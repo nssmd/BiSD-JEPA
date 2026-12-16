@@ -191,7 +191,7 @@ Swapped prompts (`0/60`) and empty prompts (`0/30`) score `0.0%` across all five
 @misc{bisdjepa2026,
   title  = {BiSD-JEPA: Bidirectional Spectral Decoupling and
             Tangent-Bundle Grounding for Embodied Control},
-  author = {{WarmPig Research}},
+  author = {{Warm Pig Team}},
   year   = {2026},
   url    = {https://github.com/nssmd/BiSD-JEPA}
 }
