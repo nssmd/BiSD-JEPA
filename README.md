@@ -136,7 +136,7 @@ All numbers match the JSON logs in [`results/`](results/).
 
 | Policy | Params (M) | Spatial | Object | Goal | L-10 | **Overall** | Goal Swap Match | L1 Unseen Para. | L2A Unseen Init | Para. Act. R@1 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **BiSD-Tangent v6 (ours)** | 9.06 | **60.0** | **60.0** | **73.3** | 20.0 | **53.3** | **70.0** | **60.0** | **63.3** | **66.9** |
+| **BiSD-Tangent (ours)** | 9.06 | **60.0** | **60.0** | **73.3** | 20.0 | **53.3** | **70.0** | **60.0** | **63.3** | **66.9** |
 | `lang_bc` (matched) | 9.05 | 43.3 | 53.3 | 50.0 | **26.7** | 43.3 | 40.0 | 26.7 | 50.0 | 35.9 |
 | Tangent-JEPA (memoryless) | 8.91 | 53.3 | 46.7 | 50.0 | 16.7 | 41.7 | 53.3 | 6.7 | 60.0 | 61.4 |
 | Static Frame Align | 7.48 | 36.7 | 40.0 | 13.3 | 16.7 | 26.7 | 13.3 | 10.0 | 23.3 | 13.6 |
