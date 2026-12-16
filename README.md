@@ -38,7 +38,11 @@ Extending heuristics-free unimodal JEPAs (LeJEPA, SADL) naively to multiple moda
 ## Architecture
 
 <p align="center">
-  <img src="assets/architecture.png" alt="BiSD-JEPA and BiSD-Tangent-JEPA Architecture" width="100%" />
+  <img src="assets/fig_teaser.png" alt="BiSD-JEPA Teaser Overview" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/fig_pipeline.png" alt="BiSD-JEPA and BiSD-Tangent-JEPA Pipeline" width="100%" />
 </p>
 
 ---
