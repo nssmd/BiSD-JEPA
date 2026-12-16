@@ -1,0 +1,16 @@
+# Same layout as configs/vta_vitb.yaml with tiny widths, for a CPU self-check.
+data:
+  kind: random
+  modalities: [V, T, A]
+  pair_types: [VT, VA, TA]
+model:
+  encoders:
+    V: {type: vit, in_ch: 3, img: [32, 32], patch: 8, dim: 64, depth: 2, heads: 4, out_dim: 64}
+    T: {type: text, vocab: 1000, ctx: 16, dim: 64, depth: 2, heads: 4, out_dim: 64}
+    A: {type: vit, in_ch: 1, img: [32, 64], patch: 8, dim: 64, depth: 2, heads: 4, out_dim: 64}
+  proj_hidden: 128
+  proj_dim: 64
+  split_ratio: 0.5
+  pred_hidden: 128
+loss: {lambda_d: 0.05, lambda_s: 0.01, lambda_perp: 0.1, num_slices: 64}
+train: {steps: 3, batch_size: 32, lr: 1.0e-3}

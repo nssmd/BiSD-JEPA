@@ -1,0 +1,9 @@
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+scipy>=1.11
+pyyaml>=6.0
+transformers>=4.44
+sentencepiece==0.2.0
+h5py>=3.10
+tqdm>=4.66

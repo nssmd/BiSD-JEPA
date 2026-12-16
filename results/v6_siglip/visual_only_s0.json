@@ -1,0 +1,130 @@
+{
+  "mode": "visual_only",
+  "seed": 0,
+  "steps": 3000,
+  "bs": 64,
+  "train_sec": 115.56,
+  "params_trainable": 6412422,
+  "params_frozen_siglip": 110271744,
+  "null_prompt_dropout": 0.0,
+  "eval_split": "test",
+  "n_test_frames": 1523,
+  "latency_ms_trainable": 2.26,
+  "val_tangent_cos": null,
+  "val_tangent_cka": null,
+  "action_mse_all": 0.05167,
+  "action_mse_l10_late": 0.05625,
+  "action_dir_cos": 0.7819,
+  "grip_acc_pct": 93.04,
+  "ret_40_r1": null,
+  "ret_40_r5": null,
+  "ret_40_act_r1": null,
+  "ret_40_act_r5": null,
+  "ret_paraphrase_r1": null,
+  "ret_paraphrase_r5": null,
+  "ret_paraphrase_act_r1": null,
+  "ret_paraphrase_act_r5": null,
+  "n_paraphrase_tasks_matched": 10,
+  "n_paraphrase_frames": 0,
+  "null_prompt_action_diff": 0.0,
+  "null_prompt_action_diff_rel": 0.0,
+  "rankme_V": 49.69,
+  "rankme_W": 66.71,
+  "rankme_P": 49.6,
+  "rankme_L": null,
+  "cf_antonym_motor_rev": 0.0,
+  "cf_control_motor_rev": 0.0,
+  "cf_delta_over_control": 0.0,
+  "cf_antonym_latent_rev": 0.0,
+  "cf_control_latent_rev": 0.0,
+  "cf_per_pair": {
+    "antonym": {
+      "open_close": {
+        "a": "open the middle drawer of the cabinet",
+        "b": "close the middle drawer of the cabinet",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9762
+      },
+      "turn_on_off": {
+        "a": "turn on the stove",
+        "b": "turn off the stove",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9681
+      },
+      "pick_up_put_down": {
+        "a": "pick up the black bowl",
+        "b": "put down the black bowl",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9616
+      },
+      "put_on_remove": {
+        "a": "put the bowl on the plate",
+        "b": "remove the bowl from the plate",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9277
+      },
+      "left_right": {
+        "a": "move the black bowl to the left",
+        "b": "move the black bowl to the right",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9928
+      },
+      "top_bottom": {
+        "a": "put the black bowl in the top drawer of the cabinet",
+        "b": "put the black bowl in the bottom drawer of the cabinet",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9881
+      }
+    },
+    "control": {
+      "open_close": {
+        "a": "open the middle drawer of the cabinet",
+        "b": "open the top drawer of the cabinet",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9779
+      },
+      "turn_on_off": {
+        "a": "turn on the stove",
+        "b": "turn on the microwave",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9033
+      },
+      "pick_up_put_down": {
+        "a": "pick up the black bowl",
+        "b": "pick up the plate",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.8302
+      },
+      "put_on_remove": {
+        "a": "put the bowl on the plate",
+        "b": "put the bowl on the stove",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.9025
+      },
+      "left_right": {
+        "a": "move the black bowl to the left",
+        "b": "move the plate to the left",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.8122
+      },
+      "top_bottom": {
+        "a": "put the black bowl in the top drawer of the cabinet",
+        "b": "put the cream cheese in the top drawer of the cabinet",
+        "motor_rev": 0.0,
+        "latent_rev": 0.0,
+        "siglip_pool_cos": 0.8189
+      }
+    }
+  }
+}

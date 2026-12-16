@@ -1,0 +1,43 @@
+# Main trimodal pretraining (Tables 1-4): ViT-B/16 vision, CLIP-style text, ViT-B/16 audio.
+# Shards are prepared with scripts in bisd/data_real.py (webdataset tar format).
+data:
+  kind: shards
+  modalities: [V, T, A]
+  pair_types: [VT, VA, TA]
+  shards:
+    VT: ["data/cc3m/{00000..00331}.tar", "data/cc12m/{00000..01242}.tar"]
+    VA: ["data/vggsound/{00000..00199}.tar"]
+    TA: ["data/audiocaps/{00000..00049}.tar"]
+  image_size: 224
+  text_ctx: 77
+  audio: {sample_rate: 16000, n_mels: 128, seconds: 10.0}
+  num_workers: 10
+model:
+  encoders:
+    V: {type: vit, in_ch: 3, img: [224, 224], patch: 16, dim: 768, depth: 12, heads: 12, out_dim: 768}
+    T: {type: text, vocab: 49408, ctx: 77, dim: 512, depth: 12, heads: 8, out_dim: 768}
+    A: {type: vit, in_ch: 1, img: [128, 1008], patch: 16, dim: 768, depth: 12, heads: 12, out_dim: 768}
+  proj_hidden: 2048
+  proj_dim: 1024          # 512 per block
+  split_ratio: 0.5
+  pred_hidden: 1024
+loss:
+  lambda_d: 0.05
+  lambda_s: 0.01
+  lambda_perp: 0.1
+  num_slices: 1024
+train:
+  steps: 100000
+  batch_size: 4096
+  lr: 5.0e-4
+  weight_decay: 0.05
+  warmup_frac: 0.05
+eval:
+  imagenet: data/imagenet
+  stsb: data/stsb
+  esc50: data/esc50
+  audioset20k: data/audioset_balanced
+  coco: data/coco
+  flickr30k: data/flickr30k
+  vggsound: data/vggsound_test
+  audiocaps: data/audiocaps_test

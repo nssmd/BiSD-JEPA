@@ -1,0 +1,1532 @@
+{
+  "test": "L1_paraphrase",
+  "episodes": [
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 231
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 164
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 167
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 0,
+      "orig_prompt": "open the middle drawer of the cabinet",
+      "eval_prompt": "pull open the cabinet's middle drawer",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 159
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 142
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 128
+    },
+    {
+      "tid": 1,
+      "orig_prompt": "put the bowl on the stove",
+      "eval_prompt": "place the bowl onto the stove",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 124
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 153
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 139
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 177
+    },
+    {
+      "tid": 2,
+      "orig_prompt": "put the wine bottle on top of the cabinet",
+      "eval_prompt": "place the wine bottle onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 3,
+      "orig_prompt": "open the top drawer and put the bowl inside",
+      "eval_prompt": "pull open the top drawer, then place the bowl in it",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 108
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 105
+    },
+    {
+      "tid": 4,
+      "orig_prompt": "put the bowl on top of the cabinet",
+      "eval_prompt": "place the bowl onto the top of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 109
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 266
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 154
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 162
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 136
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 157
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 170
+    },
+    {
+      "tid": 5,
+      "orig_prompt": "push the plate to the front of the stove",
+      "eval_prompt": "slide the plate forward to the front of the stove",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 150
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 6,
+      "orig_prompt": "put the cream cheese in the bowl",
+      "eval_prompt": "place the cream cheese into the bowl",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 164
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 178
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 75
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 161
+    },
+    {
+      "tid": 7,
+      "orig_prompt": "turn on the stove",
+      "eval_prompt": "switch the stove on",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 89
+    },
+    {
+      "tid": 8,
+      "orig_prompt": "put the bowl on the plate",
+      "eval_prompt": "place the bowl onto the plate",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 95
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "visual_only",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "visual_only",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "visual_only",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "static_align",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 146
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "static_align",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "static_align",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 207
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "tangent_memoryless",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "tangent_memoryless",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "tangent_memoryless",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "lang_bc",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 1,
+      "steps": 124
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "lang_bc",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 1,
+      "steps": 129
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "lang_bc",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "init_idx": 0,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "init_idx": 1,
+      "success": 0,
+      "steps": 300
+    },
+    {
+      "tid": 9,
+      "orig_prompt": "put the wine bottle on the rack",
+      "eval_prompt": "place the wine bottle onto the rack",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "init_idx": 2,
+      "success": 1,
+      "steps": 190
+    }
+  ],
+  "summary": {
+    "visual_only": {
+      "ok": 0,
+      "n": 30,
+      "sr": 0.0
+    },
+    "static_align": {
+      "ok": 3,
+      "n": 30,
+      "sr": 10.0
+    },
+    "tangent_memoryless": {
+      "ok": 2,
+      "n": 30,
+      "sr": 6.7
+    },
+    "lang_bc": {
+      "ok": 8,
+      "n": 30,
+      "sr": 26.7
+    },
+    "bisd_v6": {
+      "ok": 18,
+      "n": 30,
+      "sr": 60.0
+    }
+  }
+}

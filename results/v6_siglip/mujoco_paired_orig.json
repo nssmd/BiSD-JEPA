@@ -1,0 +1,863 @@
+{
+  "episodes": [
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 1,
+      "steps": 69
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 1,
+      "steps": 73
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 67
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 61
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 68
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_top_drawer",
+      "task": "open the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 1,
+      "steps": 59
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 1,
+      "steps": 68
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 1,
+      "steps": 58
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 1,
+      "steps": 62
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 1,
+      "steps": 63
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 1,
+      "steps": 58
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 66
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 60
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 1,
+      "steps": 62
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 65
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 1,
+      "steps": 61
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 1,
+      "steps": 67
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 1,
+      "steps": 63
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 1,
+      "steps": 64
+    },
+    {
+      "tag": "close_top_drawer",
+      "task": "close the top drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 1,
+      "steps": 67
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 1,
+      "steps": 145
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 138
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 169
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 1,
+      "steps": 137
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 131
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 1,
+      "steps": 152
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "open_bottom_drawer",
+      "task": "open the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 1,
+      "steps": 114
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 1,
+      "steps": 110
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 1,
+      "steps": 111
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 1,
+      "steps": 115
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 1,
+      "steps": 128
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 1,
+      "steps": 104
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 110
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 96
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 1,
+      "steps": 99
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 115
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 1,
+      "steps": 124
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 1,
+      "steps": 99
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 1,
+      "steps": 100
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 1,
+      "steps": 99
+    },
+    {
+      "tag": "close_bottom_drawer",
+      "task": "close the bottom drawer of the cabinet",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 1,
+      "steps": 119
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 1,
+      "steps": 84
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 1,
+      "steps": 87
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 1,
+      "steps": 257
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 1,
+      "steps": 85
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 1,
+      "steps": 80
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 1,
+      "steps": 83
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 85
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 93
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 1,
+      "steps": 81
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 76
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 1,
+      "steps": 86
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 1,
+      "steps": 88
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 1,
+      "steps": 84
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 1,
+      "steps": 82
+    },
+    {
+      "tag": "turn_on_stove",
+      "task": "turn on the stove",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 1,
+      "steps": 80
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "static_align",
+      "ep": 0,
+      "success": 1,
+      "steps": 140
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "static_align",
+      "ep": 1,
+      "success": 1,
+      "steps": 159
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "static_align",
+      "ep": 2,
+      "success": 1,
+      "steps": 154
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "static_align",
+      "ep": 3,
+      "success": 1,
+      "steps": 172
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "static_align",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "lang_bc",
+      "ep": 0,
+      "success": 1,
+      "steps": 196
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "lang_bc",
+      "ep": 1,
+      "success": 1,
+      "steps": 178
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "lang_bc",
+      "ep": 2,
+      "success": 1,
+      "steps": 162
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "lang_bc",
+      "ep": 3,
+      "success": 1,
+      "steps": 180
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "lang_bc",
+      "ep": 4,
+      "success": 1,
+      "steps": 189
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "bisd_v6",
+      "ep": 0,
+      "success": 1,
+      "steps": 145
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "bisd_v6",
+      "ep": 1,
+      "success": 0,
+      "steps": 260
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "bisd_v6",
+      "ep": 2,
+      "success": 1,
+      "steps": 163
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "bisd_v6",
+      "ep": 3,
+      "success": 1,
+      "steps": 197
+    },
+    {
+      "tag": "turn_off_stove",
+      "task": "turn off the stove",
+      "mode": "bisd_v6",
+      "ep": 4,
+      "success": 0,
+      "steps": 260
+    }
+  ],
+  "by_task": {
+    "open_top_drawer": {
+      "task": "open the top drawer of the cabinet",
+      "modes": {
+        "static_align": {
+          "ok": 2,
+          "n": 5,
+          "sr": 40.0
+        },
+        "lang_bc": {
+          "ok": 3,
+          "n": 5,
+          "sr": 60.0
+        },
+        "bisd_v6": {
+          "ok": 0,
+          "n": 5,
+          "sr": 0.0
+        }
+      }
+    },
+    "close_top_drawer": {
+      "task": "close the top drawer of the cabinet",
+      "modes": {
+        "static_align": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "lang_bc": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "bisd_v6": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        }
+      }
+    },
+    "open_bottom_drawer": {
+      "task": "open the bottom drawer of the cabinet",
+      "modes": {
+        "static_align": {
+          "ok": 0,
+          "n": 5,
+          "sr": 0.0
+        },
+        "lang_bc": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "bisd_v6": {
+          "ok": 1,
+          "n": 5,
+          "sr": 20.0
+        }
+      }
+    },
+    "close_bottom_drawer": {
+      "task": "close the bottom drawer of the cabinet",
+      "modes": {
+        "static_align": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "lang_bc": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "bisd_v6": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        }
+      }
+    },
+    "turn_on_stove": {
+      "task": "turn on the stove",
+      "modes": {
+        "static_align": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "lang_bc": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "bisd_v6": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        }
+      }
+    },
+    "turn_off_stove": {
+      "task": "turn off the stove",
+      "modes": {
+        "static_align": {
+          "ok": 4,
+          "n": 5,
+          "sr": 80.0
+        },
+        "lang_bc": {
+          "ok": 5,
+          "n": 5,
+          "sr": 100.0
+        },
+        "bisd_v6": {
+          "ok": 3,
+          "n": 5,
+          "sr": 60.0
+        }
+      }
+    }
+  },
+  "overall": {
+    "static_align": {
+      "ok": 21,
+      "n": 30,
+      "sr": 70.0
+    },
+    "lang_bc": {
+      "ok": 28,
+      "n": 30,
+      "sr": 93.3
+    },
+    "bisd_v6": {
+      "ok": 19,
+      "n": 30,
+      "sr": 63.3
+    }
+  }
+}

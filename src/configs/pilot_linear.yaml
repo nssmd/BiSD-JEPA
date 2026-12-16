@@ -1,0 +1,26 @@
+# Linear-Gaussian pilot (Appendix D). Three vector modalities with bidirectional
+# spectral asymmetry and a high-variance nuisance per modality.
+data:
+  kind: synthetic
+  modalities: [V, T, A]
+  pair_types: [VT, VA, TA]
+  synthetic: {k: 8, r: 4, n_nuis: 4, in_dim: 64, nuisance_scale: 3.0, noise: 0.5, asym: 3.0, view_noise: 0.3}
+model:
+  encoders:
+    V: {type: mlp, in_dim: 64, hidden: 128, depth: 2, out_dim: 16}
+    T: {type: mlp, in_dim: 64, hidden: 128, depth: 2, out_dim: 16}
+    A: {type: mlp, in_dim: 64, hidden: 128, depth: 2, out_dim: 16}
+  proj_hidden: 64
+  proj_dim: 32
+  split_ratio: 0.5
+  pred_hidden: 64
+loss:
+  lambda_d: 0.5
+  lambda_s: 0.01
+  lambda_perp: 0.1
+  num_slices: 64
+train:
+  steps: 1500
+  batch_size: 256
+  lr: 3.0e-3
+  weight_decay: 0.05
